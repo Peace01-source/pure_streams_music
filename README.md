@@ -1,17 +1,15 @@
-# meloflow
+PureStreams Music is a premium streaming platform designed for spirit-filled, scripture-based music that uplifts, strengthens, and renews the mind.
 
-A new Flutter project.
+Experience a curated collection of sounds that go beyond entertainment—music that aligns with truth, inspires faith, and creates an atmosphere of peace and focus.
 
-## Getting Started
+Core Experience
+Stream carefully selected scriptural and spirit-led music
 
-This project is a starting point for a Flutter application.
+Build a personal library of meaningful soundtracks
 
-A few resources to get you started if this is your first Flutter project:
+Engage with music that supports reflection, worship, and clarity
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Why PureStreams Music
+Not just music  intentional sound for the soul
+Clean, distraction-free listening experience
+Designed for calm, focus, and spiritual growth
